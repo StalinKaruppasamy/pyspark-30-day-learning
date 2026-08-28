@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+
+1030_discount_extract/
+merchant_billing_etl/
+pathlib_practice/
+pyspark/
