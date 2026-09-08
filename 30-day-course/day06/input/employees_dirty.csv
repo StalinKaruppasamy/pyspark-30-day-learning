@@ -1,0 +1,10 @@
+employee_id,employee_name,department,salary
+101,Arun,IT,60000
+102,John,HR,45000
+103,Kumar,IT,75000
+104,David,Finance,
+105,Raj,,80000
+106,Sam,Finance,70000
+106,Sam,Finance,70000
+107,,HR,50000
+108,Peter,IT,65000
